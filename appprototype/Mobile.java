@@ -1,0 +1,4 @@
+interface Mobile
+{
+    Mobile clone();
+}

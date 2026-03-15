@@ -1,0 +1,1 @@
+//Design and implement a system for a Mobile Operating System that manages App Icons and Widgets using the Prototype Design Pattern.
